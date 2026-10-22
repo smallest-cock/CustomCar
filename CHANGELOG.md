@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.10
+- Updated internal SDK to match latest RL version (v2.78)
+
 ## v1.0.9
 - Updated internal SDK to match latest RL version (v2.76)
 
